@@ -1,0 +1,416 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
+html {
+  font-size: 62.5%;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Nunito', sans-serif;
+  font-weight: 400;
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  background: #020024;
+  background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+  min-height: 100vh;
+}
+.game-main{
+    display: flex;
+    gap: 20rem;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    height: 60rem;
+    width: 120rem;
+    max-width: 95vw;
+    border-radius: 2rem;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    position: relative;
+    overflow: hidden;
+    padding: 0 4rem;
+}
+.player-1,.player-2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    color: #333;
+    flex: 1;
+    height: 100%;
+    position: relative;
+    padding: 2rem;
+}
+.player-tag,.player-tag2{
+    font-weight: 1000;
+    font-size: 3rem;
+ 
+}
+.player-score,.player-score2{
+    font-weight: 1000;
+    font-size: 3rem;
+    /* position:absolute; */
+}
+.player-2{
+    position: relative;
+    left: auto;
+}
+.current-score{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    justify-content: center;
+    align-items: center;
+    position: static;
+    color: white;
+    background: rgb(0,51,102);
+    background: linear-gradient(159deg, rgba(0,51,102,1) 0%, rgba(15,82,186,1) 100%);
+    width: 15rem;
+    height: 10rem;
+    border-radius: 1rem;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    margin-top: 2rem;
+}
+.current-text,.current-text2{
+    font-weight: 600;
+    font-size: 2rem;
+    
+}
+.current-score-1,.current-score-2{
+ font-weight: 600;
+    font-size: 3rem;
+    
+}
+.current-score2{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    justify-content: center;
+    align-items: center;
+    position: static;
+    color: white;
+    background: rgb(0,51,102);
+    background: linear-gradient(159deg, rgba(0,51,102,1) 0%, rgba(15,82,186,1) 100%);
+    width: 15rem;
+    height: 10rem;
+    border-radius: 1rem;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    margin-top: 2rem;
+}
+.components{
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+}
+.dice-img{
+    height: 12rem;
+    width: 12rem;
+    position: static;
+    background-color: #333;
+    border-radius: 1rem;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    margin-bottom: 2rem;
+}
+.btn{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+    position: static;
+    transform: none;
+}
+
+/* From Uiverse.io by cssbuttons-io */ 
+button {
+  padding: 1.3em 3em;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  font-weight: 500;
+  color: #000;
+  background-color: #fff;
+  border: none;
+  border-radius: 45px;
+  box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease 0s;
+  cursor: pointer;
+  outline: none;
+}
+
+button:hover {
+  background-color: #23c483;
+  box-shadow: 0px 15px 20px rgba(46, 229, 157, 0.4);
+  color: #fff;
+  transform: translateY(-7px);
+}
+
+button:active {
+  transform: translateY(-1px);
+}
+
+.hidden{
+display: none;
+}
+
+/* 📱 Mobile Devices (320px - 768px) */
+@media (max-width: 768px) {
+  html {
+    font-size: 50%;
+  }
+
+  body {
+    padding: 2rem 1rem;
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .game-main {
+    flex-direction: column !important;
+    gap: 2rem !important;
+    height: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 2rem !important;
+    margin: 0 !important;
+    justify-content: flex-start !important;
+  }
+
+  .player-1, .player-2 {
+    position: static !important;
+    margin: 0 !important;
+    padding: 1rem !important;
+    background: rgba(255, 255, 255, 0.1) !important;
+    border-radius: 1rem !important;
+    backdrop-filter: blur(10px) !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    flex: none !important;
+    height: auto !important;
+  }
+
+  .player-2 {
+    left: auto !important;
+  }
+
+  .player-tag, .player-tag2 {
+    font-size: 2rem !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  .
+  .current-score, .current-score2 {
+    position: static !important;
+    width: 100% !important;
+    height: auto !important;
+    padding: 1rem !important;
+    margin-top: 1rem !important;
+  }
+
+  .current-text, .current-text2 {
+    font-size: 1.2rem !important;
+  }
+
+  .current-score-1, .current-score-2 {
+    font-size: 2rem !important;
+  }
+
+  .components {
+    position: static !important;
+    order: -1 !important;
+    margin-bottom: 2rem !important;
+    top: auto !important;
+    left: auto !important;
+    transform: none !important;
+    z-index: auto !important;
+  }
+
+  .dice-img {
+    position: static !important;
+    height: 8rem !important;
+    width: 8rem !important;
+    margin-bottom: 1rem !important;
+  }
+
+  .btn {
+    position: static !important;
+    transform: none !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    gap: 1rem !important;
+    justify-content: center !important;
+  }
+
+  button {
+    padding: 1rem 2rem !important;
+    font-size: 1rem !important;
+    min-width: 120px !important;
+    flex: 1 !important;
+    max-width: 150px !important;
+  }
+}
+
+/* 📱 Small Mobile Devices (320px - 480px) */
+@media (max-width: 480px) {
+  html {
+    font-size: 45%;
+  }
+
+  body {
+    padding: 1rem 0.5rem !important;
+  }
+
+  .game-main {
+    padding: 1rem !important;
+    gap: 1.5rem !important;
+  }
+
+  .player-tag, .player-tag2 {
+    font-size: 1.8rem !important;
+  }
+
+  .player-score, .player-score2 {
+    font-size: 2rem !important;
+  }
+
+  .current-text, .current-text2 {
+    font-size: 1rem !important;
+  }
+
+  .current-score-1, .current-score-2 {
+    font-size: 1.8rem !important;
+  }
+
+  .dice-img {
+    height: 6rem !important;
+    width: 6rem !important;
+  }
+
+  .btn {
+    flex-direction: column !important;
+    width: 100% !important;
+  }
+
+  button {
+    width: 100% !important;
+    max-width: none !important;
+    padding: 1.2rem !important;
+    font-size: 1.1rem !important;
+  }
+}
+
+/* 💻 Tablets (769px - 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .game-main {
+    gap: 10rem;
+    width: 90rem;
+    height: 50rem;
+    padding: 0 2rem;
+  }
+
+  .player-1, .player-2 {
+    padding: 1.5rem;
+  }
+
+  .dice-img {
+    height: 10rem;
+    width: 10rem;
+  }
+
+  .btn {
+    gap: 1.5rem;
+  }
+
+  button {
+    padding: 1.1em 2.5em;
+    font-size: 11px;
+  }
+}
+
+/* 🖥️ Large Screens (1025px+) */
+@media (min-width: 1025px) {
+  .game-main {
+    gap: 20rem;
+    width: 120rem;
+    height: 60rem;
+  }
+
+  .player-tag, .player-tag2 {
+    font-size: 3.5rem;
+  }
+
+  .player-score, .player-score2 {
+    font-size: 4rem;
+  }
+
+  .current-text, .current-text2 {
+    font-size: 2.2rem;
+  }
+
+  .current-score-1, .current-score-2 {
+    font-size: 3.5rem;
+  }
+
+  .dice-img {
+    height: 14rem;
+    width: 14rem;
+  }
+
+  button {
+    padding: 1.5em 3.5em;
+    font-size: 13px;
+  }
+}
+
+/* 🖥️ Extra Large Screens (1400px+) */
+@media (min-width: 1400px) {
+  .game-main {
+    width: 140rem;
+    height: 70rem;
+    gap: 25rem;
+  }
+
+  .player-tag, .player-tag2 {
+    font-size: 4rem;
+  }
+
+  .player-score-1, .player-score-2 {
+    font-size: 5rem;
+  }
+
+  .dice-img {
+    height: 16rem;
+    width: 16rem;
+  }
+}
+.a{
+  display: none;
+}
+.player-score-1, .player-score-2 {
+    font-size: 2.5rem !important;
+    margin-bottom: 1rem !important;
+  }
+  .winner{
+    display: none;
+  }
+  .active-turn {
+  color: red;  /* text becomes red when it's that player's turn */
+  font-weight: bold; /* optional: make it stand out */
+}
